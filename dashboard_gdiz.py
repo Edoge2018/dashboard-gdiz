@@ -34,7 +34,7 @@ C_YELL  = "#FFF2CC"
 st.markdown(f"""
 <style>
     .main {{ background-color: #FAFAFA; }}
-    .block-container {{ padding-top: 1rem; padding-bottom: 1rem; }}
+    .block-container {{ padding-top: 3rem; padding-bottom: 1rem; }}
     .kpi-card {{
         background: white; border-radius: 10px; padding: 1.2rem;
         text-align: center; border-left: 5px solid {C_BLUE};
